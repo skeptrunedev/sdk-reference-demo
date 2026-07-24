@@ -1,0 +1,85 @@
+{
+  "$schema": "https://mintlify.com/docs.json",
+  "theme": "aspen",
+  "name": "Auth0 Docs",
+  "description": "Auth0 SDK reference documentation",
+  "styling": {
+    "eyebrows": "breadcrumbs"
+  },
+  "colors": {
+    "primary": "#7549F2",
+    "light": "#B3A7FF",
+    "dark": "#343434"
+  },
+  "fonts": {
+    "body": {
+      "family": "Inter",
+      "source": "https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap",
+      "format": "woff2"
+    }
+  },
+  "background": {
+    "decoration": "gradient"
+  },
+  "logo": {
+    "light": "/docs/images/logo/light.svg",
+    "dark": "/docs/images/logo/dark.svg",
+    "href": "https://auth0.com/docs/"
+  },
+  "favicon": "/docs/images/logo/favicon.svg",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Home",
+        "pages": [
+          "index"
+        ]
+      },
+      {
+        "tab": "SPA JS",
+        "icon": "js",
+        "sdk": {
+          "format": "typedoc",
+          "source": "sdk-artifacts/spa-js/typedoc.json",
+          "directory": "libraries/auth0-spa-js"
+        }
+      },
+      {
+        "tab": "ASP.NET Core",
+        "icon": "microsoft",
+        "sdk": {
+          "format": "docfx",
+          "source": "sdk-artifacts/aspnetcore/api",
+          "directory": "libraries/auth0-aspnetcore-authentication"
+        }
+      },
+      {
+        "tab": "Java MVC",
+        "icon": "java",
+        "sdk": {
+          "format": "javadoc",
+          "source": "https://repo1.maven.org/maven2/com/auth0/mvc-auth-commons/1.12.0/mvc-auth-commons-1.12.0-javadoc.jar",
+          "directory": "libraries/mvc-auth-commons"
+        }
+      },
+      {
+        "tab": "Python",
+        "icon": "python",
+        "sdk": {
+          "format": "sphinx",
+          "source": "sdk-artifacts/python/json",
+          "directory": "libraries/auth0-python"
+        }
+      },
+      {
+        "tab": "PHP",
+        "icon": "php",
+        "sdk": {
+          "format": "phpdoc",
+          "source": "sdk-artifacts/php",
+          "directory": "libraries/auth0-php"
+        }
+      }
+    ]
+  }
+}
